@@ -14,5 +14,10 @@ namespace HelloGitApp
             Console.WriteLine("quel est ton nom ?");
             string nom = Console.ReadLine();
         }
+        static public void AfficherDateJour()
+        {
+            Console.WriteLine("date");
+
+        }
     }
 }
