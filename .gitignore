@@ -1,6 +1,6 @@
-HelloGit/HelloGitApp/HelloGitApp/bin
-HelloGit/HelloGitApp/HelloGitApp/obj
-HelloGit/HelloGitApp/HelloGitApp/.vs
+HelloGitApp/HelloGitApp/bin
+HelloGitApp/HelloGitApp/obj
+HelloGitApp/.vs
 HelloGit/HelloGitApp/HelloGitApp/*.user
 HelloGit/HelloGitApp/HelloGitApp/*.suo
 HelloGit/HelloGitApp/HelloGitApp/*.cache
